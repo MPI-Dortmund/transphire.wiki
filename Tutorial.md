@@ -109,6 +109,9 @@ Thinking example for the program crYOLO 1.1.0:
   That means, that the first crYOLO run will run on GPU 0, the second crYOLO run on GPU 1 and the third crYOLO run on GPU 2.
   Since those can run in parallel and one job on three GPUs is not much faster than one job on one GPU, I choose yes and move this option to the **Rare** tab.
 
+**After modification**
+
+![screen shot 2018-09-19 at 15 47 29](https://user-images.githubusercontent.com/18047816/45757318-5a51fd00-bc23-11e8-8007-c89581bf663b.png)
 
 ## Copy Tab
 
