@@ -1,5 +1,4 @@
-## **SPHIRE, crYOLO, and EMAN do use python 2, but TranSPHIRE uses python 3.**
-**Do I need to combine the environments somehow to use those within TranSPHIRE?**
+# **SPHIRE, crYOLO, and EMAN do use python 2, but TranSPHIRE uses python 3. Do I need to combine the environments somehow to use those within TranSPHIRE?**
 
 > No you do not need to combine the environments if you use anaconda for the installation.
 > Anaconda is dealing with different environments in a smart way, so we do not need to worry about it.
