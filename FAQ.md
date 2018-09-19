@@ -1,5 +1,3 @@
-# FAQ
-
 - **SPHIRE, crYOLO, and EMAN do use python 2, but TranSPHIRE uses python 3.**
 **Do I need to combine the environments somehow to use those within TranSPHIRE?**
 
