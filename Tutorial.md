@@ -247,3 +247,11 @@ In addition to general information settings, the valid value range for all impor
 
 ### Notification_widget tab
 
+Notifications can be send via e-mail or telegram bots.
+
+To be able to use a telegram bot, one needs to create one [first](https://core.telegram.org/bots).
+
+The resulting bot token can be specified in the "Bot token" widget and default users can be specified in the "Default names telegram" widget.
+
+To use e-mail for the notifications, one needs to specify a SMTP server address and an e-mail address.
+
