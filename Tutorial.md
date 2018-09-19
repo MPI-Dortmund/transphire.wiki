@@ -234,7 +234,16 @@ The general tab contains the general settings information.
 
 This tab is there to set the mount points.
 
-By clicking the "Add mount point", one can specify different mount points.
+By clicking the "Add mount point", one can specify different mount points.  
+The tabs can be arranged in a different order and this influences the order of the mount points in the final GUI.
 
 The values for the different fields can be asked from your system administrator.  
 The "Typ" value specifies the type of the mount point.
+
+### Notification tab
+
+In this tab, rules for notifications can be set.  
+In addition to general information settings, the valid value range for all imported values can be set here.  
+
+### Notification_widget tab
+
