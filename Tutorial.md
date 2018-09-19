@@ -1,2 +1,3 @@
-* [Getting started](getting_started)
-* [Run TranSPHIRE](run_transphire)
+# Getting started
+
+After the successful installation of TranSPHIRE (explained [here](Installation)).
