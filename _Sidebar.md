@@ -11,3 +11,7 @@
       * [Mount tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#mount-tab)
       * [Notification tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#notification-tab)
       * [Notification_widget tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#notification_widget-tab)
+      * [Others tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#others)
+      * [Path tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#path)
+      * [Pipeline tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#pipeline)
+      * [External software tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#external-software)
