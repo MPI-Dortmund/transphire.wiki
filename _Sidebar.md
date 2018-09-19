@@ -1,3 +1,3 @@
-[Home](Home)
-[FAQ](FAQ)
-[Home](Home)
+* [Home](Home)
+* [FAQ](FAQ)
+* [Tutorial](Tutorial)
