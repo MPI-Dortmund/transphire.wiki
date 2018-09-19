@@ -1,10 +1,17 @@
-Welcome to the TranSPHIRE wiki!
-
-
-Content:
-
+* [Home](Home)
 * [FAQ](FAQ)
 * [Installation](Installation)
 * [Tutorial](Tutorial)
   * [Getting started](https://github.com/MPI-Dortmund/transphire/wiki/getting-started)
-  * [Run TranSPHIRE](https://github.com/MPI-Dortmund/transphire/wiki/run-transphire)
+    * [Install TranSPHIRE](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#install-transphire-explained-here)
+    * [Setup TranSPHIRE](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#setup-transphire-in-default-settings-mode-to-adjust-the-global-default-settings)
+      * [General remarks](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#general-remarks)
+      * [Copy tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#copy-tab)
+      * [General tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#general-tab)
+      * [Mount tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#mount-tab)
+      * [Notification tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#notification-tab)
+      * [Notification_widget tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#notification_widget-tab)
+      * [Others tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#others)
+      * [Path tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#path)
+      * [Pipeline tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#pipeline)
+      * [External software tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#external-software)
