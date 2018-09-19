@@ -12,7 +12,7 @@ This will open the "Default settings" dialog:
 
 ![screen shot 2018-09-19 at 13 14 44](https://user-images.githubusercontent.com/18047816/45750287-b65e5680-bc0e-11e8-90f5-6a32782c9073.png)
 
-## General remarks
+### General remarks
 
 Most tabs contain settings about the appearance of this tab in the final GUI.
 
@@ -113,7 +113,7 @@ Thinking example for the program crYOLO 1.1.0:
 
 ![screen shot 2018-09-19 at 15 47 29](https://user-images.githubusercontent.com/18047816/45757318-5a51fd00-bc23-11e8-8007-c89581bf663b.png)
 
-## Copy Tab
+### Copy Tab
 
 The Copy tab is responsible for the workflow and the logic of TranSPHIRE.
 
@@ -167,3 +167,74 @@ The default programs and mount points for the different can be set here:
 
 * Delete stack after compression?
 > If the mrc stack should be deleted after successful compression
+
+### General tab
+
+The general tab contains the general settings information.
+
+
+
+* Software 
+> Default software version
+
+* Type
+> Default frame data type
+
+* Camera
+> Default camera
+
+* Search path frames
+> This path is meant for the directory containing the session frames.
+> Usually, one does not set the default path here.
+
+* Search path meta
+> This path is meant for the directory containing the session meta information.
+> Usually, one does not set the default path here.
+
+* Input extension
+> Input extension of the frame stack
+
+* Output extension
+> Output extension of the frame stack after the copy command (Should be mrc if the input extension is mrc or dm4)
+
+* Project name
+> Name of the current project.
+> Usually, one does not set the default name here.
+
+* Number of frames
+> Expected number of frames of the data collection.
+> This value is used to verify, that the frame stack is not corrupt.
+
+* Rename micrographs
+> If the micrographs should be renamed
+
+* Rename prefix
+> Prefix of the renamed micrographs
+
+* Rename suffix
+> Suffix of the renamed micrographs
+
+* Start number
+> Number that will be used for the next incoming image
+
+* Estimated mic number
+> Estimated number of micrographs of the data collection.
+> This value is used to define the number of leading zeros of the renaming number.
+
+* Project directory
+> TranSPHIRE project directory.
+> This needs to be specified and should not be changed.
+
+* Scratch directory
+> TranSPHIRE scratch directory.
+> One can specify a scratch directory to speedup the process.
+> If there is no scratch disc available, this needs to be the same directory as the project directory.
+
+### Mount tab
+
+This tab is there to set the mount points.
+
+By clicking the "Add mount point", one can specify different mount points.
+
+The values for the different fields can be asked from your system administrator.
+The "Typ" 
