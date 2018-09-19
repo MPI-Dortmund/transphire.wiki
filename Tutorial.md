@@ -14,7 +14,7 @@ This will open the "Default settings" dialog:
 
 ## General remarks
 
-Most tabs do have settings about the appearance in the final GUI.
+Most tabs contain settings about the appearance of this tab in the final GUI.
 
 <img width="268" alt="screen shot 2018-09-19 at 14 31 31" src="https://user-images.githubusercontent.com/18047816/45753330-b8c5ae00-bc18-11e8-90c7-59f80c4b9b8b.png">
 
