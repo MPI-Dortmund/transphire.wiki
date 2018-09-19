@@ -40,7 +40,7 @@ Thinking example for the program crYOLO 1.1.0:
   Therefore, we have symlinks to the latest version on our dedicated TranSPHIRE machine.
 
   I add the symlink to the field:
-  > /home/em-transfer-user/shared/config_last.json  
+  /home/em-transfer-user/shared/config_last.json    
   and change the tab to **Advanced**.
   I choose **Advanced**, since most of the time people do not need to adjust this setting.
   But I know, that some people do have a self-trained model for their project, so some users will change this setting from time to time.
@@ -52,7 +52,7 @@ Thinking example for the program crYOLO 1.1.0:
   Therefore, we have symlinks to the latest version on our dedicated TranSPHIRE machine.
 
   I add the symlink to the field:
-  > /home/em-transfer-user/shared/model_last.h5 
+  /home/em-transfer-user/shared/model_last.h5 
   and change the tab to **Advanced**.
   I choose **Advanced**, since most of the time people do not need to adjust this setting.
   But I know, that some people do have a self-trained model for their project, so some users will change this setting from time to time.
