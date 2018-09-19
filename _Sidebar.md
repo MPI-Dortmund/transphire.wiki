@@ -7,4 +7,7 @@
     * [Start TranSPHIRE](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#start-transphire-in-default-settings-mode-to-adjust-the-global-default-settings)
       * [General remarks](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#general-remarks)
       * [Copy tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#copy-tab)
-      
+      * [General tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#general-tab)
+      * [Mount tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#mount-tab)
+      * [Notification tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#notification-tab)
+      * [Notification_widget tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#notification_widget-tab)
