@@ -4,7 +4,7 @@
 * [Tutorial](Tutorial)
   * [Getting started](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#getting-started)
     * [Install TranSPHIRE](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#install-transphire-explained-here)
-    * [Start TranSPHIRE](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#start-transphire-in-default-settings-mode-to-adjust-the-global-default-settings)
+    * [Setup TranSPHIRE](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#setup-transphire-in-default-settings-mode-to-adjust-the-global-default-settings)
       * [General remarks](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#general-remarks)
       * [Copy tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#copy-tab)
       * [General tab](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#general-tab)
