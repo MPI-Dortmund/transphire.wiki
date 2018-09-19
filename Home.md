@@ -6,3 +6,4 @@ Content:
 * [FAQ](FAQ)
 * [Installation](Installation)
 * [Tutorial](Tutorial)
+* [Known issues](Known\ issues)
