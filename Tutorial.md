@@ -270,3 +270,30 @@ The others tab is used for other settings ^^
 * Project name pattern example
 > Examples for the pattern specified in the "Project name pattern"
 
+### Path
+
+In the Path tab, the absolute paths to the different programs can be specified.
+
+If the tab name is different from **Main** the program will not show up in the final GUI.
+
+### Pipeline
+
+In the pipeline tab, the number of threads per process can be specified.  
+Usually, we use the following number of threads:
+
+* Meta: 1 (Should not be changed)
+* Find: 1 (Should not be changed)
+* Import: 1 (Should not be changed)
+* Motion: Number of GPUs
+* CTF: Number of GPUs for GCTF, Number of GPUs * 2 for other programs
+* Picking: Number of GPUs
+* Compress: Same as Motion
+* Copy_work: 1 (Should not be changed)
+* Copy_hdd: 1 (Should not be changed)
+* Copy_backup: 1 (Should not be changed)
+
+### External software
+
+The settings for the external software packages wrapped by TranSPHIRE should be setup following the recommendations here: [General remarks](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#general-remarks)
+
+For further information about the settings, please refer to the manual of the program itself.
