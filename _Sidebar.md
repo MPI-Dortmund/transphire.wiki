@@ -15,3 +15,4 @@
       * [Path tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#path)
       * [Pipeline tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#pipeline)
       * [External software tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#external-software)
+  * [Run TranSPHIRE](https://github.com/MPI-Dortmund/transphire/wiki/run-transphire)
