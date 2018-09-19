@@ -1,8 +1,8 @@
 # Getting started
 
-* Install TranSPHIRE (explained [here](Installation)).
+## Install TranSPHIRE (explained [here](Installation)).
 
-* Start TranSPHIRE in "Default settings" mode to adjust the global default settings.
+## Start TranSPHIRE in "Default settings" mode to adjust the global default settings.
 
 Run the command from the command line:
 
@@ -12,13 +12,112 @@ This will open the "Default settings" dialog:
 
 ![screen shot 2018-09-19 at 13 14 44](https://user-images.githubusercontent.com/18047816/45750287-b65e5680-bc0e-11e8-90f5-6a32782c9073.png)
 
-In the upper tab row (Order might vary)
+## General remarks
 
-<img width="294" alt="screen shot 2018-09-19 at 14 03 36"   src="https://user-images.githubusercontent.com/18047816/45752187-f0325b80-bc14-11e8-8f60-a29ff4f2f3cc.png">
+Most tabs do have settings about the appearance in the final GUI.
 
-Choose "TranSPHIRE settings".
+<img width="268" alt="screen shot 2018-09-19 at 14 31 31" src="https://user-images.githubusercontent.com/18047816/45753330-b8c5ae00-bc18-11e8-90c7-59f80c4b9b8b.png">
+
+This number specifies how many setting entries per column are shown.
+For each "Setting window" there are three tabs available to simplify the usability of TranSPHIRE, while at the same time allow advanced users to tweak the settings to their liking.
+
+The tab categories are: ***Main***, ***Advanced***, and ***Rare***.
+
+Since each facility has it's own data collection scheme, every setting can be moved to one of this categories by changing the value next to the setting.
+
+![screen shot 2018-09-19 at 15 02 27](https://user-images.githubusercontent.com/18047816/45754846-122fdc00-bc1d-11e8-8277-0cfab2531be8.png)
+
+Thinking example for the program crYOLO 1.1.0:
+
+**Before modification**
+
+![screen shot 2018-09-19 at 15 05 00](https://user-images.githubusercontent.com/18047816/45754979-633fd000-bc1d-11e8-81c8-059c93d61a98.png)
+
+1. --conf
+
+  In our lab, we do pick most of the time with crYOLO in combination with the generalized model.
+  Updates for the generalized model and the related configuration file in crYOLO evolve quite quickly.
+  Therefore, we have symlinks to the latest version on our dedicated TranSPHIRE machine.
+
+  I add the symlink to the field:
+  > /home/em-transfer-user/shared/config_last.json  
+  and change the tab to **Advanced**.
+  I choose **Advanced**, since most of the time people do not need to adjust this setting.
+  But I know, that some people do have a self-trained model for their project, so some users will change this setting from time to time.
+
+2. --weights
+
+  In our lab, we do pick most of the time with crYOLO in combination with the generalized model.
+  Updates for the generalized model and the related configuration file in crYOLO evolve quite quickly.
+  Therefore, we have symlinks to the latest version on our dedicated TranSPHIRE machine.
+
+  I add the symlink to the field:
+  > /home/em-transfer-user/shared/model_last.h5 
+  and change the tab to **Advanced**.
+  I choose **Advanced**, since most of the time people do not need to adjust this setting.
+  But I know, that some people do have a self-trained model for their project, so some users will change this setting from time to time.
+
+3. --threshold
+
+  For the generalized model, the value of 0.3 works good most of the time.
+  Therefore, I do not change this value, but move it to **Advanced**.
+  This has the effect, that the user is only exposed to it, if the person exchanges the model and config with the self-trained model.
+
+4. Pixel size (A/px)
+
+  The pixel size is used to filter the image prior picking.
+  This needs to be set correctly.
+  Therefore, I will leave this in the **Main** tab.
+
+5. Box size
+
+  This value is used to visualize the picked particles within TranSPHIRE.
+  Since every project is different, this will be in the **Main** tab.
+
+6. --filament
+
+  Some lab members work on helical filaments, therefore, I move it to the **Advanced** tab.
+
+7. --filament_width | --box_distance | --minium_number_boxes
+
+  This settings are related to the filament mode, there I also move them to the **Advanced** tab.
+
+8. Filter micrographs
+
+  To filter the images prior to picking improves the picking quality.
+  Therefore, I move this to **Rare**.
+
+9. Filter value high pass (A) | Filter value low pass (A)
+
+  Since those values only needs to be changed, in case a self-made model is used with different filter options, this setting is moved to **Advanced**.
+
+10. --patch
+
+  By default, the patch size is read from the config file, therefore changing this option is nearly never necessary.
+  Therefore, this is moved to **Rare**.
+
+11. --gpu
+
+  This Options specifies the numbers of the GPUs that can be used.
+  On a machine with 1 GPU this would be just "0", on another one with 4 GPUs this would be "0 1 2 3".
+  In our case, the machine has 3 GPUs, therefore I change the value to "0 1 2".
+  Since this value is specific for this machine, it will not be changed and the setting is moved to **Rare**.
+
+12. Split GPU?
+
+  TranSPHIRE has the option to split the specified GPUs into it's own processes.
+  That means, that the first crYOLO run will run on GPU 0, the second crYOLO run on GPU 1 and the third crYOLO run on GPU 2.
+  Since those can run in parallel and one job on three GPUs is not much faster than one job on one GPU, I choose yes and move this option to the **Rare** tab.
+
+
+## Copy Tab
+
+The Copy tab is responsible for the workflow and the logic of TranSPHIRE.
+
+In the upper tab row (Order might vary) choose "TranSPHIRE settings" and in the lower row "Copy".
 
 ![screen shot 2018-09-19 at 14 12 42](https://user-images.githubusercontent.com/18047816/45752533-160c3000-bc16-11e8-9643-4ac8fb2ae5c8.png)
 
+The 
 
 
