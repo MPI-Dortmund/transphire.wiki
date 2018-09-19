@@ -23,4 +23,15 @@ The general procedure is as follows:
 
 ## Mount tab
 
-First 
+Mount all necessary mount points that are required for the run.
+
+In our case, we have different file servers for our cluster and one backup server.
+The user mounts the file server that contains the home directory, the backup server and the microscope's camera pc.
+
+## Settings tab
+
+Specify all necessary settings to make each program work.  
+For the meaning of each settings, please refer to the programs manual.
+
+In addition to the external program settings, there is another option in the ***Motion*** tab under ***Frames***.  
+Here, one can specify a sub-range of frames that will be averaged to a motion corrected and dose unweighted average image.
