@@ -121,6 +121,49 @@ In the upper tab row (Order might vary) choose "TranSPHIRE settings" and in the 
 
 ![screen shot 2018-09-19 at 14 12 42](https://user-images.githubusercontent.com/18047816/45752533-160c3000-bc16-11e8-9643-4ac8fb2ae5c8.png)
 
-The 
+The default programs and mount points for the different can be set here:
 
+* Copy to work
+> Default work mount point
 
+* Copy to backup
+> Default backup mount point
+
+* Copy to HDD
+> Default HDD mount point
+
+* Motion
+> Default program for motion correction
+
+* CTF
+> Default program for ctf estimation
+
+* Picking
+> Default program for picking
+
+* Compress data
+> If the data should be compressed
+
+* Session to work | HDD | backup
+> If the EPU session information should be copied to work | HDD | backup mount point
+
+* Frames to work | HDD | backup
+> If the Frames should be copied to work | HDD | backup mount point
+
+* Meta to work | HDD | backup
+> If the meta information should be copied to work | HDD | backup mount point
+
+* Sum to work | HDD | backup
+> If the corrected sum files should be copied to work | HDD | backup mount point
+
+* CTF to work | HDD | backup
+> If the CTF files should be copied to work | HDD | backup mount point
+
+* Picking to work | HDD | backup
+> If the picking files should be copied to work | HDD | backup mount point
+
+* Delete data after import?
+> If the original data on the camera computer should be deleted
+
+* Delete stack after compression?
+> If the mrc stack should be deleted after successful compression
