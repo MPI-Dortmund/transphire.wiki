@@ -2,7 +2,7 @@
 
 ## Install TranSPHIRE (explained [here](Installation)).
 
-## Start TranSPHIRE in "Default settings" mode to adjust the global default settings.
+## Setup TranSPHIRE in "Default settings" mode to adjust the global default settings.
 
 Run the command from the command line:
 
