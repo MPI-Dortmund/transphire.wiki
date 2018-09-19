@@ -18,7 +18,7 @@ In the upper tab row (Order might vary)
 
 Choose "TranSPHIRE settings".
 
-![screen shot 2018-09-19 at 14 11 55](https://user-images.githubusercontent.com/18047816/45752500-fb39bb80-bc15-11e8-9c51-4140837e89b9.png)
+![screen shot 2018-09-19 at 14 12 42](https://user-images.githubusercontent.com/18047816/45752533-160c3000-bc16-11e8-9643-4ac8fb2ae5c8.png)
 
 
 
