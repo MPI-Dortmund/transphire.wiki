@@ -255,3 +255,18 @@ The resulting bot token can be specified in the "Bot token" widget and default u
 
 To use e-mail for the notifications, one needs to specify a SMTP server address and an e-mail address.
 
+### Others
+
+The others tab is used for other settings ^^
+
+* Image
+> The image in the lower right corner of the TranSPHIRE GUI can be specified here.
+> By default, the TranSPHIRE logo is used.
+
+* Project name pattern
+> To establish a unified project naming convention in the lab, the project name pattern can be specified here.
+> The pattern is given with regular expression syntax, starting with ^ and ending with $ [Regular expression](https://docs.python.org/3/library/re.html).
+
+* Project name pattern example
+> Examples for the pattern specified in the "Project name pattern"
+
