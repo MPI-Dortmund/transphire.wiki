@@ -1,4 +1,4 @@
-* [Installation](Installation)
-* [Getting started](Getting started)
-* [TranSPHIRE](TranSPHIRE)
-* [Known issues](Known issues)
+* [installation](Installation)
+* [getting_started](Getting started)
+* [run_transphire](Run TranSPHIRE)
+* [known_issues](Known issues)
