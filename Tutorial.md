@@ -236,5 +236,5 @@ This tab is there to set the mount points.
 
 By clicking the "Add mount point", one can specify different mount points.
 
-The values for the different fields can be asked from your system administrator.
-The "Typ" 
+The values for the different fields can be asked from your system administrator.  
+The "Typ" value specifies the type of the mount point.
