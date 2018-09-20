@@ -277,6 +277,9 @@ If the tab name is different from **Main** the program will not show up in the f
 ## Pipeline
 
 In the pipeline tab, the number of threads per process can be specified.  
+
+If one is specifying a value different from 1 the final GUI will show the status per thread instead of per program.
+
 Usually, we use the following number of threads:
 
 * Meta: 1 (Should not be changed)
