@@ -1,5 +1,3 @@
-# Run TranSPHIRE
-
 To run TranSPHIRE, type in the terminal:
 
 `transphire`
