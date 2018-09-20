@@ -16,3 +16,7 @@
       * [Pipeline tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#pipeline)
       * [External software tab](https://github.com/MPI-Dortmund/transphire/wiki/getting-started#external-software)
   * [Run TranSPHIRE](https://github.com/MPI-Dortmund/transphire/wiki/run-transphire)
+    * [Setup a session](https://github.com/MPI-Dortmund/transphire/wiki/Run-TranSPHIRE#setup-a-session)
+    * [Setup a session](https://github.com/MPI-Dortmund/transphire/wiki/Run-TranSPHIRE#setup-a-session)
+    * [Setup a session](https://github.com/MPI-Dortmund/transphire/wiki/Run-TranSPHIRE#setup-a-session)
+    * [Monitor mode](https://github.com/MPI-Dortmund/transphire/wiki/Run-TranSPHIRE#monitor-mode)
