@@ -298,8 +298,6 @@ Usually, we use the following number of threads:
 * Copy_hdd: 1 (Should not be changed)
 * Copy_backup: 1 (Should not be changed)
 
-## External software
+# Ready to use!
+[You are now ready to use TranSPHIRE](https://github.com/MPI-Dortmund/transphire/wiki/run-transphire)
 
-The settings for the external software packages wrapped by TranSPHIRE should be setup following the recommendations here: [General remarks](https://github.com/MPI-Dortmund/transphire/wiki/Tutorial#general-remarks)
-
-For further information about the settings, please refer to the manual of the program itself.
