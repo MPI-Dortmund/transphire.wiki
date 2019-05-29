@@ -6,6 +6,11 @@ Run the command from the command line:
 
 `transphire --edit_settings`
 
+In case the appearing window is too large for your screen, adjust the font size (default 20).  
+For example:
+
+> transphire --edit\_settings --font 8
+
 This will open the "Default settings" dialog:
 
 ![screen shot 2018-09-19 at 13 14 44](https://user-images.githubusercontent.com/18047816/45750287-b65e5680-bc0e-11e8-90f5-6a32782c9073.png)
