@@ -41,4 +41,7 @@ Install transphire
 
 Install transphire
 
+### Ready to configure TranSPHIRE
+[You are now ready to configure your TranSPHIRE Installation](https://github.com/MPI-Dortmund/transphire/wiki/getting-started)
+
 > pip install transphire
